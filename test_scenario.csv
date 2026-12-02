@@ -1,0 +1,7 @@
+action,direction
+takeoff_cmd,
+move_step,N
+move_step,E
+move_step,S
+return_home,
+dock_cmd,
